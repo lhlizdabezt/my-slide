@@ -1,16 +1,6 @@
-# Line-Free Visual Safety Pass - 2026-06-02
+# v1.0.1 - Build and preview guide
 
-## Scope
-
-This release refreshes `my-slide` SVG visuals for English-facing GitHub portfolio review.
-
-## Changes
-
-- Replaced line-based SVG motion with card-based, line-free visual layouts.
-- Kept SVG text English and ASCII-safe.
-- Removed connector-line, dashed-line, dotted-line and scan-line patterns from generated visual assets.
-- Preserved the repository description, topics, source files and release-backed evidence model.
-
-## Review Context
-
-The updated visuals are designed for GitHub README rendering, mobile review and HR or engineering portfolio screening.
+- Documented how to develop a deck, build a static export, and serve client-side routes.
+- Captured the included 13-page upstream example from a local static build.
+- Removed the unused banner that animated curved path shapes.
+- Verified the build and opened the sample deck in Microsoft Edge with no browser exceptions.
