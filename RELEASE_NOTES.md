@@ -1,6 +1,7 @@
-# v1.0.1 - Build and preview guide
+# Working with the Getting Started deck
 
-- Documented how to develop a deck, build a static export, and serve client-side routes.
-- Captured the included 13-page upstream example from a local static build.
-- Removed the unused banner that animated curved path shapes.
-- Verified the build and opened the sample deck in Microsoft Edge with no browser exceptions.
+December 20, 2026
+
+The guide explains how the title, shared styles, and page order are defined in the upstream [open-slide](https://github.com/open-slide/open-slide) example. The attached diagram maps the three exports. The existing static preview remains in the README.
+
+This update changes documentation only. The 13-page sample, its assets, and the hosting configuration are unchanged. No site was deployed.
